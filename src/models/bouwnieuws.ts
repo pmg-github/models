@@ -110,8 +110,10 @@ export class BouwnieuwsSelectionItem {
   addedAt?: string | null;
 }
 
-export interface StoredBouwnieuwsSelectionItem
-  extends Omit<BouwnieuwsSelectionItem, "addedAt"> {
+export interface StoredBouwnieuwsSelectionItem extends Omit<
+  BouwnieuwsSelectionItem,
+  "addedAt"
+> {
   addedAt: Date | string | null;
 }
 
