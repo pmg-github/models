@@ -1,11 +1,12 @@
 import type { AvailableVideo } from "./video";
 export type BouwnieuwsLanguage = "nl" | "fr";
-export type BouwnieuwsStatus = 0 | 1 | 2 | 3;
+export type BouwnieuwsStatus = 0 | 1 | 2 | 3 | 4;
 export declare const bouwnieuwsStatusLabels: {
     readonly 0: "Concept";
     readonly 1: "Klaar voor PVP";
     readonly 2: "Video opgeladen";
     readonly 3: "Gepubliceerd";
+    readonly 4: "Offline";
 };
 export interface BouwnieuwsProject<TDate = string> {
     projectCode: string;

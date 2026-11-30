@@ -18,13 +18,14 @@ import {
 import type { AvailableVideo } from "./video";
 
 export type BouwnieuwsLanguage = "nl" | "fr";
-export type BouwnieuwsStatus = 0 | 1 | 2 | 3;
+export type BouwnieuwsStatus = 0 | 1 | 2 | 3 | 4;
 
 export const bouwnieuwsStatusLabels = {
   0: "Concept",
   1: "Klaar voor PVP",
   2: "Video opgeladen",
   3: "Gepubliceerd",
+  4: "Offline",
 } as const;
 
 export interface BouwnieuwsProject<TDate = string> {

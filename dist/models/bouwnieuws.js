@@ -17,6 +17,7 @@ exports.bouwnieuwsStatusLabels = {
     1: "Klaar voor PVP",
     2: "Video opgeladen",
     3: "Gepubliceerd",
+    4: "Offline",
 };
 class BouwnieuwsSelectionItem {
     jobCode;
