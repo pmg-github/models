@@ -41,6 +41,13 @@ export interface MagJobActionViewModel {
     updater: string | null;
     updatedAt: Date | string | null;
 }
+export interface MagJobOrderViewModel {
+    magazine: string;
+    thema: string;
+    format: string;
+    pdfDate: Date | string | null;
+    appearDate: Date | string | null;
+}
 export declare class MagJobSaveRequest {
     title: string | undefined;
     briefing: string | undefined;

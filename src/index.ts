@@ -452,6 +452,7 @@ import {
 import {
   MagJobActionStatusEnum,
   MagJobActionViewModel,
+  MagJobOrderViewModel,
   MagJobSaveRequest,
   MagJobViewModel,
 } from "./models/magjobs";
@@ -797,6 +798,7 @@ export {
   BoArticleSaveRequest,
   ArticleContributorArticleSaveModel,
   MagJobViewModel,
+  MagJobOrderViewModel,
   DashboardLogViewModel,
   DashboardLogResourceEnum,
   BoArticleStatsModel,

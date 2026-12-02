@@ -47,6 +47,15 @@ export interface MagJobActionViewModel {
   updatedAt: Date | string | null;
 }
 
+// Not really order stuff, more like metadata for the magazine it will appear in as restult of the order(lines) it's on
+export interface MagJobOrderViewModel {
+  magazine: string;
+  thema: string;
+  format: string;
+  pdfDate: Date | string | null;
+  appearDate: Date | string | null;
+}
+
 export class MagJobSaveRequest {
   // Not sure what validation rules should be on here, for now no validtion rules, everything is optional
   title: string | undefined;
