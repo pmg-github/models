@@ -458,6 +458,7 @@ import {
 } from "./models/magjobs";
 
 import {
+  DashboardLogEntry,
   DashboardLogResourceEnum,
   DashboardLogViewModel,
 } from "./models/dashboardlog";
@@ -799,6 +800,7 @@ export {
   ArticleContributorArticleSaveModel,
   MagJobViewModel,
   MagJobOrderViewModel,
+  DashboardLogEntry,
   DashboardLogViewModel,
   DashboardLogResourceEnum,
   BoArticleStatsModel,
