@@ -51,6 +51,7 @@ export interface MagJobActionViewModel {
 export interface MagJobOrderViewModel {
   magazine: string;
   thema: string;
+  orderNumber: string;
   format: string;
   pdfDate: Date | string | null;
   appearDate: Date | string | null;
