@@ -1,5 +1,6 @@
 // Import and re-export your modules
 export * from "./models/bouwnieuws";
+export * from "./models/trackingLinks";
 export type { AvailableVideo, VideoProjectSearchResult } from "./models/video";
 import {
   ArticleOrderByType,

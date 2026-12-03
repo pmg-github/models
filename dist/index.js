@@ -19,6 +19,7 @@ exports.CartDiscountAddRequest = exports.CartUpdateRequest = exports.CartDeleteI
 exports.AKAcademyAccredationRequest = exports.ArticleStatusEnum = exports.MagJobSaveRequest = exports.MagJobActionStatusEnum = exports.DashboardLogResourceEnum = exports.ArticleContributorTypeEnum = exports.BannerWidthEnum = exports.PubPollDto = exports.SubmitVote = void 0;
 // Import and re-export your modules
 __exportStar(require("./models/bouwnieuws"), exports);
+__exportStar(require("./models/trackingLinks"), exports);
 const article_1 = require("./models/article"); //help
 Object.defineProperty(exports, "ArticleOrderByType", { enumerable: true, get: function () { return article_1.ArticleOrderByType; } });
 Object.defineProperty(exports, "articleOrderByData", { enumerable: true, get: function () { return article_1.articleOrderByData; } });

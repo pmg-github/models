@@ -1,4 +1,5 @@
 export * from "./models/bouwnieuws";
+export * from "./models/trackingLinks";
 export type { AvailableVideo, VideoProjectSearchResult } from "./models/video";
 import { ArticleOrderByType, articleOrderByData, ArticleType, articleTypeData, ArticlePremiumType, ArticleSearchOptions, BoArticleListModel, BoArticleStatus, BoArticleJobTask, BoArticleType, bcArticleListModel, BcArticleDetailModel, BcArticleDetailIntressesModel, BcArticleIntresseReachModel, BcListingDetailModel, bcListingListModel, BoArticleMetaDataModel, BoArticleFileModel, BoArticleProductModel, BoArticleTranscriptionModel, ArticleTypeModel, BoArticleImageModel, BoArticleSaveRequest, ArticleContributorArticleSaveModel, BoArticleStatsModel, ArticleStatusEnum } from "./models/article";
 import { SearchResultsSaveRequest } from "./models/search";
