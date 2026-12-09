@@ -1,5 +1,16 @@
 import { IsDateString, IsNotEmpty } from "class-validator";
 
+export interface AKAccredationViewModel {
+  id: number;
+  contactId: number;
+  firstName: string | null;
+  lastName: string | null;
+  email: string;
+  activityNumber: number;
+  title: string;
+  date: string | Date;
+}
+
 export class AKAcademyAccredationRequest {
   @IsNotEmpty()
   contactId!: number;

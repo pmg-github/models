@@ -470,7 +470,10 @@ import {
   InteractionAdd,
 } from "./models/adds";
 
-import { AKAcademyAccredationRequest } from "./models/akacademy";
+import {
+  AKAcademyAccredationRequest,
+  AKAccredationViewModel,
+} from "./models/akacademy";
 
 export {
   BoHeroDetailView,
@@ -817,4 +820,5 @@ export {
   BcInteractionAddListModel,
   NewsletterStatsDetailViewModel,
   AKAcademyAccredationRequest,
+  AKAccredationViewModel,
 };
