@@ -4,6 +4,8 @@ export interface AKAccredationViewModel {
     firstName: string | null;
     lastName: string | null;
     email: string;
+    riziv: number | null;
+    language: string | null;
     activityNumber: number;
     title: string;
     date: string | Date;
